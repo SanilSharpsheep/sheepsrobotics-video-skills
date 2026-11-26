@@ -1,0 +1,68 @@
+[
+ {
+  "i": 1,
+  "start": 0.0,
+  "end": 3.845,
+  "text": "This robot drove exactly two meters, and it never once looked at the floor."
+ },
+ {
+  "i": 2,
+  "start": 4.226,
+  "end": 6.74,
+  "text": "Leo measured it twice, because he didn't believe it."
+ },
+ {
+  "i": 3,
+  "start": 7.122,
+  "end": 9.416,
+  "text": "So how does a robot know how far it went?"
+ },
+ {
+  "i": 4,
+  "start": 9.798,
+  "end": 13.891,
+  "text": "You see, inside the motor is a sensor that counts every bit of every turn."
+ },
+ {
+  "i": 5,
+  "start": 14.273,
+  "end": 15.752,
+  "text": "It's called an encoder."
+ },
+ {
+  "i": 6,
+  "start": 16.134,
+  "end": 20.178,
+  "text": "Magnets spin past tiny sensors, and each pass sends a little electric tick."
+ },
+ {
+  "i": 7,
+  "start": 20.56,
+  "end": 23.172,
+  "text": "This motor makes forty-two ticks every turn."
+ },
+ {
+  "i": 8,
+  "start": 23.554,
+  "end": 27.83,
+  "text": "Count the ticks, divide by forty-two, and you know how many times the motor turned."
+ },
+ {
+  "i": 9,
+  "start": 28.212,
+  "end": 34.249,
+  "text": "Through the gearbox, that tells you how far the wheel turned, and the wheel's distance around tells you how far the robot rolled."
+ },
+ {
+  "i": 10,
+  "start": 34.631,
+  "end": 36.741,
+  "text": "So the robot stops right at two meters."
+ },
+ {
+  "i": 11,
+  "start": 37.123,
+  "end": 39.694,
+  "text": "Leo's tape measure agrees. He's still checking."
+ }
+]

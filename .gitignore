@@ -1,0 +1,13 @@
+node_modules/
+out/
+build/
+tmp/
+stills/
+*.mp4
+!examples/**/out/*.pdf
+vo_tight.wav
+voice_only.wav
+mix_raw.wav
+stem_*.wav
+.env
+dist/
