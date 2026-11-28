@@ -19,6 +19,10 @@ Every pack also includes **shorts-script-and-sound** (story research, the hook-f
 
 Download a pack from this repo's Releases page, or build them yourself: `python scripts/make_packs.py` (writes folders and zips to `dist/`).
 
+## Recommended extras
+- **ponytail** (`skills/ponytail`, MIT, by DietrichGebert, github.com/DietrichGebert/ponytail): a "lazy senior dev" coding mode that makes the smallest change that fully fixes a problem. Handy when Claude is fixing a render bug and starts rewriting half the project.
+- **LoudCaps** ([open the studio](https://abayatazhan.github.io/loudcaps-open/studio/)): free, open-source, browser-based animated captions for Shorts, Reels and TikTok. The skills here leave captions off by default; run your finished video through LoudCaps to add them. Not part of this repo, just a link.
+
 ## Repo layout
 ```
 skills/      one folder per skill (SKILL.md)

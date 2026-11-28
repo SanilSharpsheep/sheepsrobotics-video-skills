@@ -7,6 +7,13 @@ Everything in this repo was written for the SheepsRobotics channel and is MIT-li
 |---|---|---|
 | rea-video skill (English port, shortened) | `skills/rea-video/` | Apache-2.0, Copyright 2026 JuneYaooo. Original: github.com/JuneYaooo/rea-video. Licence and NOTICE are in that folder. |
 
+| ponytail skill | `skills/ponytail/` | MIT, Copyright 2026 DietrichGebert. Original: github.com/DietrichGebert/ponytail. Licence is in that folder. Included unchanged. |
+
+## Linked, not included
+| Tool | Licence |
+|---|---|
+| LoudCaps (abayatazhan.github.io/loudcaps-open) | described by its site as free and open source; check its own page for terms |
+
 ## Downloaded by the skills at run time (not included here)
 | Tool | Used by | Licence |
 |---|---|---|

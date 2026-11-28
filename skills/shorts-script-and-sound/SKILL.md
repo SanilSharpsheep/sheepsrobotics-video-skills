@@ -47,6 +47,9 @@ ffmpeg -i in.mp4 -c:v libx264 -profile:v high -level 4.2 -pix_fmt yuv420p -crf 1
 ```
 A 200+ MB, 30 Mbps file can fail to upload ("file unreadable"); the settings above keep a 60 s Short around 20-90 MB. No film grain: it bloats the file and turns to mush after YouTube's compression.
 
+## 5b. Captions
+Captions are off in the render by default. Add them afterwards with a caption tool, for example LoudCaps (free, open source, runs in the browser: https://abayatazhan.github.io/loudcaps-open/studio/). Hand it the final mp4; `sentence_times.json` and the voice-over text help if the tool accepts a transcript.
+
 ## 6. Package
 - Title: the hook as a repeatable template ("How a ___ works", "Why ___ didn't ___", "___ is NOT the reason"), one emoji max.
 - 6-8 hashtags starting with `#Shorts`. A 2-3 sentence description with the sources.
